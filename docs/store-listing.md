@@ -668,9 +668,7 @@ Language: the interface is available in English, Simplified Chinese and
 Traditional Chinese, chosen in Settings > Display and remembered between
 launches.
 
-Known limitations, stated rather than glossed over: the process table's rows are
-not yet announced individually by screen readers (the row data is read cell by
-cell), the painted resource gauges (per-core CPU, memory/swap/disk totals, GPU
+Known limitations, stated rather than glossed over: the painted resource gauges (per-core CPU, memory/swap/disk totals, GPU
 and network values) are not yet exposed to screen readers, and at 150-200% zoom
 the memory and disk panes keep some values below the visible area, where only a
 mouse-wheel scroll reaches them. A change of state (a connection going STALE, a
@@ -683,7 +681,7 @@ with a retained test in the audit behind this statement.
 ```
 
 Do not use "fully accessible", "WCAG 2.2 AA compliant" or "screen-reader
-friendly": A-1 and A-2 make a blanket claim false.
+friendly": A-1 makes a blanket claim false.
 
 ## Notes for certification
 
