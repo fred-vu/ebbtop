@@ -173,6 +173,12 @@ impl Palette {
     }
 }
 
+/// Minimum height for every pointer target (WCAG 2.2 AA 2.5.8, audit
+/// A-12). Applied as the interact-size floor for controls and as the
+/// floor for table row pitch, so the two heights the app is built from
+/// cannot drift under the criterion.
+pub const INTERACTIVE_MIN_H: f32 = 24.0;
+
 /// The shipped dark scheme. Every value is the literal this app shipped as a
 /// `const` before themes existed; `default_palette_is_the_shipped_dark_literals`
 /// pins that, and the pinned contrast table in `widgets.rs` keeps the audited
